@@ -1,0 +1,29 @@
+[
+  {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "branch": "Computer Science",
+    "year": "1",
+    "wing": "tech",
+    "message": "I want to join to learn more about web development.",
+    "timestamp": "2026-03-14T17:26:16.039Z"
+  },
+  {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "branch": "Computer Science",
+    "year": "1",
+    "wing": "tech",
+    "message": "I want to join to learn more about web development.",
+    "timestamp": "2026-03-14T17:27:53.197Z"
+  },
+  {
+    "name": "Mohammed Sufiyan",
+    "email": "mohammedsufiyan8084@gmail.com",
+    "branch": "ISE",
+    "year": "1",
+    "wing": "tech",
+    "message": "say",
+    "timestamp": "2026-03-14T20:00:20.437Z"
+  }
+]

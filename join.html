@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Innovative Compskey (NIC)</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER / NAVIGATION BAR -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#home">
+                    <img src="nic-logo.jpeg" alt="NIC Logo" class="header-logo">
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-toggle" id="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list" id="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="index.html#about" class="nav-link">About</a></li>
+                    <li><a href="index.html#domains" class="nav-link">Domains</a></li>
+                    <li><a href="team.html" class="nav-link">Team</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="index.html#events" class="nav-link">Events</a></li>
+                    <li><a href="index.html#timeline" class="nav-link">Timeline</a></li>
+                    <li><a href="index.html#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="join.html" class="nav-link active">Recruitment</a></li>
+                    <li><a href="index.html#resources" class="nav-link">Resources</a></li>
+                    <li><a href="index.html#blogs" class="nav-link">Blogs</a></li>
+                    <li><a href="index.html#tech-stack" class="nav-link">Tech Stack</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+
+        <!-- RECRUITMENT SYSTEM -->
+        <section id="recruitment" class="recruitment section" style="padding-top: 150px; min-height: 80vh;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Join NIC</h2>
+                    <p>Apply to become a part of our wings</p>
+                </div>
+
+                <div class="form-container glass-card p-lg">
+                    <form id="recruitment-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required placeholder="Mohammed Sufiyan">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="MVJ25IS029@mvjce.edu.in">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="branch">Branch</label>
+                                <input type="text" id="branch" required placeholder="Computer Science">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="year">Year of Study</label>
+                                <select id="year" required>
+                                    <option value="" disabled selected>Select Year</option>
+                                    <option value="1">1st Year</option>
+                                    <option value="2">2nd Year</option>
+                                    <option value="3">3rd Year</option>
+                                    <option value="4">4th Year</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="wing">Wing Selection</label>
+                            <select id="wing" required>
+                                <option value="" disabled selected>Select a Wing</option>
+                                <option value="tech">Tech Team</option>
+                                <option value="design">Design Team</option>
+                                <option value="media">Media Team</option>
+                                <option value="content">Content Team</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Why do you want to join this wing?</label>
+                            <textarea id="message" rows="4" required placeholder="Describe your interest..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary full-width">Submit Application</button>
+
+                        <div class="success-message" id="form-success">
+                            <i class="fas fa-check-circle"></i> Application submitted successfully! We will contact you
+                            soon.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Nova Innovative Compskey. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

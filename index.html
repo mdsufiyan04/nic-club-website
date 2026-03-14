@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Innovative Compskey (NIC)</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER / NAVIGATION BAR -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#home">
+                    <img src="nic-logo.jpeg" alt="NIC Logo" class="header-logo">
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-toggle" id="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list" id="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="index.html#about" class="nav-link">About</a></li>
+                    <li><a href="index.html#domains" class="nav-link">Domains</a></li>
+                    <li><a href="team.html" class="nav-link">Team</a></li>
+                    <li><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li><a href="index.html#events" class="nav-link">Events</a></li>
+                    <li><a href="index.html#timeline" class="nav-link">Timeline</a></li>
+                    <li><a href="index.html#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="join.html" class="nav-link">Recruitment</a></li>
+                    <li><a href="index.html#resources" class="nav-link">Resources</a></li>
+                    <li><a href="index.html#blogs" class="nav-link">Blogs</a></li>
+                    <li><a href="index.html#tech-stack" class="nav-link">Tech Stack</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <!-- HOME PAGE (SUMMARY ONLY) -->
+        <section id="home" class="hero section">
+            <div class="hero-bg">
+                <canvas id="hero-canvas"></canvas>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h2 class="club-name">Nova Innovative <span class="highlight">Compskey</span></h2>
+
+                    <div class="tagline-box glass-card">
+                        <p class="tagline">"Innovation without a foundation is like a building without roots.<br>
+                            Our main goal is to focus on building strong foundations.<br>
+                            Master the basics today, and the advanced skills will follow."</p>
+                    </div>
+
+                    <p class="hero-intro">
+                        Nova Innovative Compskey (NIC) is a student innovation community focused on building strong
+                        technical foundations, developing real-world skills, and encouraging collaborative project
+                        development among aspiring engineers.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="join.html" class="btn btn-primary">Join the Club</a>
+                        <a href="projects.html" class="btn btn-secondary glass-btn">Explore Projects</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About Us</h2>
+                </div>
+                <div class="about-content glass-card p-lg">
+                    <p class="lead"><strong>Nova Innovative Compskey (NIC)</strong> is a student-driven innovation club
+                        dedicated to strengthening technical knowledge, encouraging creativity, and helping students
+                        build real-world solutions.</p>
+                    <p>The club bridges the gap between academic learning and industry skills through collaborative
+                        projects, workshops, and innovation-driven initiatives.</p>
+                    <p>NIC provides students opportunities to learn modern technologies, participate in hackathons, and
+                        develop strong professional portfolios.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLUB DOMAINS / WINGS -->
+        <section id="domains" class="domains section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Wings</h2>
+                    <p>Explore the diverse teams that make up NIC</p>
+                </div>
+
+                <div class="grid wings-grid">
+                    <!-- Wing 1 -->
+                    <div class="wing-card glass-card hover-anim">
+                        <div class="wing-icon"><i class="fas fa-code"></i></div>
+                        <h3>Tech Team</h3>
+                        <p>Focuses on core technical skills and development.</p>
+                        <ul class="sub-domains">
+                            <li>Web Development</li>
+                            <li>Artificial Intelligence</li>
+                            <li>App Development</li>
+                            <li>Cyber Security</li>
+                            <li>UI/UX Design</li>
+                        </ul>
+                    </div>
+
+                    <!-- Wing 2 -->
+                    <div class="wing-card glass-card hover-anim">
+                        <div class="wing-icon"><i class="fas fa-palette"></i></div>
+                        <h3>Design Team</h3>
+                        <p>Responsible for visual branding, UI designs, event posters, and all creative assets.</p>
+                    </div>
+
+                    <!-- Wing 3 -->
+                    <div class="wing-card glass-card hover-anim">
+                        <div class="wing-icon"><i class="fas fa-camera"></i></div>
+                        <h3>Media Team</h3>
+                        <p>Handles photography, videography, and social media coverage of events.</p>
+                    </div>
+
+                    <!-- Wing 4 -->
+                    <div class="wing-card glass-card hover-anim">
+                        <div class="wing-icon"><i class="fas fa-pen-nib"></i></div>
+                        <h3>Content Team</h3>
+                        <p>Responsible for blogs, documentation, technical articles, and event summaries.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVENTS & WORKSHOPS -->
+        <section id="events" class="events section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Events & Workshops</h2>
+                    <p>Learn, interact, and grow with us</p>
+                </div>
+
+                <div class="grid events-grid">
+                    <!-- Event 1 -->
+                    <div class="event-card glass-card hover-anim">
+                        <div class="event-poster-placeholder">
+                            <!-- Event Poster Image Placeholder -->
+                            <span>Poster Space</span>
+                        </div>
+                        <div class="event-info">
+                            <h3>Web Development Bootcamp</h3>
+                            <p>A beginner friendly workshop covering HTML, CSS, and JavaScript fundamentals.</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="event-card glass-card hover-anim">
+                        <div class="event-poster-placeholder">
+                            <!-- Event Poster Image Placeholder -->
+                            <span>Poster Space</span>
+                        </div>
+                        <div class="event-info">
+                            <h3>AI for Beginners</h3>
+                            <p>Introduction to machine learning and artificial intelligence concepts.</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 3 -->
+                    <div class="event-card glass-card hover-anim">
+                        <div class="event-poster-placeholder">
+                            <!-- Event Poster Image Placeholder -->
+                            <span>Poster Space</span>
+                        </div>
+                        <div class="event-info">
+                            <h3>UI/UX Design Workshop</h3>
+                            <p>Hands-on workshop teaching modern interface design using Figma.</p>
+                        </div>
+                    </div>
+
+                    <!-- Event 4 -->
+                    <div class="event-card glass-card hover-anim">
+                        <div class="event-poster-placeholder">
+                            <!-- Event Poster Image Placeholder -->
+                            <span>Poster Space</span>
+                        </div>
+                        <div class="event-info">
+                            <h3>Hackathon Prep Session</h3>
+                            <p>Training session on idea generation, teamwork, and rapid prototyping for hackathons.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CLUB TIMELINE -->
+        <section id="timeline" class="timeline section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Journey</h2>
+                    <p>The history and growth of NIC</p>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <h3>2023</h3>
+                            <h4>Club Founded</h4>
+                            <p>The beginning of our innovation journey.</p>
+                            <!-- Timeline image placeholder -->
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <h3>2024</h3>
+                            <h4>First Technical Workshop Conducted</h4>
+                            <p>Successfully trained students in core concepts.</p>
+                            <!-- Timeline image placeholder -->
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <h3>2024</h3>
+                            <h4>Organized Inter-College Hackathon</h4>
+                            <p>Brought together talented minds for competitive building.</p>
+                            <!-- Timeline image placeholder -->
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <h3>2025</h3>
+                            <h4>Expanded to Multiple Technical Domains</h4>
+                            <p>Grew our reach with new specialized wings.</p>
+                            <!-- Timeline image placeholder -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS / IMPACT -->
+        <section id="achievements" class="achievements section gradient-bg">
+            <div class="container">
+                <div class="grid stats-grid" id="stats-container">
+                    <div class="stat-item glass-card transparent">
+                        <i class="fas fa-users stat-icon"></i>
+                        <h3 class="counter" data-target="850">0</h3>
+                        <p>Students Trained+</p>
+                    </div>
+
+                    <div class="stat-item glass-card transparent">
+                        <i class="fas fa-laptop-code stat-icon"></i>
+                        <h3 class="counter" data-target="40">0</h3>
+                        <p>Projects Built+</p>
+                    </div>
+
+                    <div class="stat-item glass-card transparent">
+                        <i class="fas fa-calendar-alt stat-icon"></i>
+                        <h3 class="counter" data-target="25">0</h3>
+                        <p>Events Conducted+</p>
+                    </div>
+
+                    <div class="stat-item glass-card transparent">
+                        <i class="fas fa-trophy stat-icon"></i>
+                        <h3 class="counter" data-target="15">0</h3>
+                        <p>Hackathon Wins+</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESOURCES SECTION -->
+        <section id="resources" class="resources section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Learning Resources</h2>
+                    <p>Curated tools and platforms to boost your skills</p>
+                </div>
+
+                <div class="grid resources-grid">
+                    <!-- Resource Category 1 -->
+                    <div class="resource-card glass-card">
+                        <h3><i class="fas fa-terminal icon-accent"></i> Coding Practice</h3>
+                        <ul class="resource-links">
+                            <li><a href="#" target="_blank">LeetCode</a></li>
+                            <li><a href="#" target="_blank">HackerRank</a></li>
+                            <li><a href="#" target="_blank">CodeChef</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Resource Category 2 -->
+                    <div class="resource-card glass-card">
+                        <h3><i class="fas fa-pen-ruler icon-accent"></i> UI/UX Tools</h3>
+                        <ul class="resource-links">
+                            <li><a href="#" target="_blank">Figma</a></li>
+                            <li><a href="#" target="_blank">Canva</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Resource Category 3 -->
+                    <div class="resource-card glass-card">
+                        <h3><i class="fas fa-graduation-cap icon-accent"></i> Learning Platforms</h3>
+                        <ul class="resource-links">
+                            <li><a href="#" target="_blank">freeCodeCamp</a></li>
+                            <li><a href="#" target="_blank">Coursera</a></li>
+                            <li><a href="#" target="_blank">Udemy</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="github-guide glass-card mt-md p-lg">
+                    <h3><i class="fab fa-github icon-accent"></i> GitHub Beginner's Guide</h3>
+                    <div class="grid guide-grid mt-sm">
+                        <div class="guide-item">
+                            <h4>What is GitHub?</h4>
+                            <p>A cloud-based platform for version control and collaboration, enabling developers to host
+                                and review code.</p>
+                        </div>
+                        <div class="guide-item">
+                            <h4>How Repositories Work</h4>
+                            <p>A repository (repo) is like a project folder. It contains all project files and stores
+                                each file's revision history.</p>
+                        </div>
+                        <div class="guide-item">
+                            <h4>How to Push Code</h4>
+                            <p>Use commands: <code>git add .</code> (stage), <code>git commit -m "msg"</code> (save),
+                                and <code>git push</code> (upload to server).</p>
+                        </div>
+                        <div class="guide-item">
+                            <h4>How Teams Collaborate</h4>
+                            <p>Teams use branches to work in parallel, pull requests to propose changes, and merges to
+                                combine code safely.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOG / TECH ARTICLES -->
+        <section id="blogs" class="blogs section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Latest Articles</h2>
+                    <p>Insights, guides, and tech trends</p>
+                </div>
+
+                <div class="grid blogs-grid">
+                    <div class="blog-card glass-card hover-anim">
+                        <div class="blog-content">
+                            <h3>How to Prepare for Hackathons</h3>
+                            <p>A comprehensive guide on teamwork, idea validation, and rapid prototyping under a time
+                                limit.</p>
+                            <a href="#" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="blog-card glass-card hover-anim">
+                        <div class="blog-content">
+                            <h3>Beginner Coding Roadmap</h3>
+                            <p>Step-by-step path to learning programming, from choosing your first language to building
+                                projects.</p>
+                            <a href="#" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="blog-card glass-card hover-anim">
+                        <div class="blog-content">
+                            <h3>Understanding GitHub for Developers</h3>
+                            <p>Deep dive into version control, branching strategies, and open source contributions.</p>
+                            <a href="#" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="blog-card glass-card hover-anim">
+                        <div class="blog-content">
+                            <h3>Top Technology Trends in 2026</h3>
+                            <p>Exploring the future of AI, quantum computing, IoT, and what skills will be in high
+                                demand.</p>
+                            <a href="#" class="read-more">Read Article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECH STACK SECTION -->
+        <section id="tech-stack" class="tech-stack section gradient-bg">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Technology Stack</h2>
+                    <p>Tools and languages we work with</p>
+                </div>
+
+                <div class="stack-icons">
+                    <div class="stack-item hover-anim glass-card transparent"><i
+                            class="fab fa-html5"></i><span>HTML</span></div>
+                    <div class="stack-item hover-anim glass-card transparent"><i
+                            class="fab fa-css3-alt"></i><span>CSS</span></div>
+                    <div class="stack-item hover-anim glass-card transparent"><i
+                            class="fab fa-js"></i><span>JavaScript</span></div>
+                    <div class="stack-item hover-anim glass-card transparent"><i
+                            class="fab fa-python"></i><span>Python</span></div>
+                    <div class="stack-item hover-anim glass-card transparent"><i
+                            class="fab fa-react"></i><span>React</span></div>
+                    <div class="stack-item hover-anim glass-card transparent"><i
+                            class="fab fa-figma"></i><span>Figma</span></div>
+                    <div class="stack-item hover-anim glass-card transparent"><i
+                            class="fab fa-github"></i><span>GitHub</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RANDOM PROJECT IDEA GENERATOR -->
+        <section class="idea-generator section">
+            <div class="container">
+                <div class="generator-box glass-card text-center p-lg">
+                    <h2>Need a Project Idea?</h2>
+                    <p>Click below to generate a random project concept to build.</p>
+
+                    <div class="idea-display" id="idea-display">
+                        Click the button to reveal an idea!
+                    </div>
+
+                    <button id="generate-btn" class="btn btn-primary mt-sm"><i class="fas fa-lightbulb"></i> Generate
+                        Idea</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section id="faq" class="faq section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+
+                <div class="faq-container">
+                    <div class="faq-item glass-card">
+                        <div class="faq-question">
+                            <h3>What is NIC?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Nova Innovative Compskey (NIC) is a student innovation community focused on building
+                                strong technical foundations and real-world skills through collaborative projects.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-card">
+                        <div class="faq-question">
+                            <h3>Who can join?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Any student with an interest in technology, design, media, or content writing can join,
+                                regardless of their branch or year of study.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item glass-card">
+                        <div class="faq-question">
+                            <h3>Do beginners get opportunities?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Absolutely! We focus on building strong foundations. We host beginner-friendly bootcamps
+                                and provide mentorship so anyone can learn and grow from scratch.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Get In Touch</h2>
+                    <p>Connect with us on our platforms</p>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" class="social-icon glass-card hover-anim" aria-label="Email"><i
+                            class="fas fa-envelope"></i></a>
+                    <a href="#" class="social-icon glass-card hover-anim" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon glass-card hover-anim" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon glass-card hover-anim" aria-label="WhatsApp"><i
+                            class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Nova Innovative Compskey. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
